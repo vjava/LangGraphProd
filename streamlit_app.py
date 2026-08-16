@@ -1,7 +1,7 @@
-﻿import streamlit as st
+import streamlit as st
 import requests
 
-st.set_page_config(page_title="Banking RAG Chat", page_icon="ðŸ¦", layout="wide")
+st.set_page_config(page_title="Banking RAG Chat", page_icon="🏦", layout="wide")
 
 hide_st_style = """
             <style>
@@ -12,10 +12,10 @@ hide_st_style = """
             """
 st.markdown(hide_st_style, unsafe_allow_html=True)
 
-st.title("ðŸ¦ Banking RAG Context Retrieval Chat")
+st.title("🏦 Banking RAG Context Retrieval Chat")
 st.caption("Ask questions about internal banking policies, KYC, and credit scores.")
 
-API_URL = "[http://127.0.0.1:8000](http://127.0.0.1:8000)"
+API_URL = "http://127.0.0.1:8000/query"
 
 st.sidebar.header("Configuration")
 top_k = st.sidebar.slider("Select Top K Chunks:", min_value=1, max_value=10, value=2)
@@ -28,9 +28,10 @@ if st.button("Submit RAG Query", type="primary"):
     else:
         with st.spinner("Retrieving context & generating answer..."):
             try:
+                # Direct post call with clean URL string
                 response = requests.post(
-                    f"{API_URL}/query",
-                    json={"query": query, "top_k": top_k},
+                    API_URL,
+                    json={"query": query.strip(), "top_k": top_k},
                     timeout=30.0
                 )
                 
@@ -48,7 +49,7 @@ if st.button("Submit RAG Query", type="primary"):
                     
                     chunks = data.get("source_documents", [])
                     if chunks:
-                        with st.expander("ðŸ“„ Retrieved Context Chunks", expanded=True):
+                        with st.expander("📄 Retrieved Context Chunks", expanded=True):
                             for idx, chunk in enumerate(chunks, 1):
                                 st.markdown(f"**Chunk {idx}:**")
                                 st.info(chunk)
