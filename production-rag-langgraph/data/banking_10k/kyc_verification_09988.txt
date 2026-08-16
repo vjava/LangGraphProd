@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-09988
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: Address Change Request
+CUSTOMER ID: CUST-961746
+ACCOUNT NUMBER: ACC-502028616
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: PENDING VERIFICATION
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #09988 initiated under Address Change Request guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 186,093.
+3. Customer Communication History: Customer CUST-961746 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-989 passed with risk status: PENDING VERIFICATION.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

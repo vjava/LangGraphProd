@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00903
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Tax Saver FD
+CUSTOMER ID: CUST-595236
+ACCOUNT NUMBER: ACC-531300911
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00903 initiated under Tax Saver FD guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 69,957.
+3. Customer Communication History: Customer CUST-595236 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-461 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

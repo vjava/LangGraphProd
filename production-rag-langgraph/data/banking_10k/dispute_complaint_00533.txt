@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00533
+CATEGORY: DISPUTE_COMPLAINT
+SUB-CATEGORY: Unauthorized Debit
+CUSTOMER ID: CUST-751520
+ACCOUNT NUMBER: ACC-979318424
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00533 initiated under Unauthorized Debit guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 445,510.
+3. Customer Communication History: Customer CUST-751520 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-693 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

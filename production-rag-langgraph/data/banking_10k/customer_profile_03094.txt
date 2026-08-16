@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-03094
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-168396
+ACCOUNT NUMBER: ACC-509066028
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #03094 initiated under NRI Account guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,276,314.
+3. Customer Communication History: Customer CUST-168396 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-452 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-06139
+CATEGORY: DISPUTE_COMPLAINT
+SUB-CATEGORY: Unauthorized Debit
+CUSTOMER ID: CUST-404746
+ACCOUNT NUMBER: ACC-185227566
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #06139 initiated under Unauthorized Debit guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 272,690.
+3. Customer Communication History: Customer CUST-404746 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-780 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

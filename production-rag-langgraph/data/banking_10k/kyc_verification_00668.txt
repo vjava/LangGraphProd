@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00668
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: Video KYC Verification
+CUSTOMER ID: CUST-388483
+ACCOUNT NUMBER: ACC-892568119
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00668 initiated under Video KYC Verification guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,820,778.
+3. Customer Communication History: Customer CUST-388483 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-732 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

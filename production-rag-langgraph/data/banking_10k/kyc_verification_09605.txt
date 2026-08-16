@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-09605
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: PAN-Aadhaar Linking
+CUSTOMER ID: CUST-399619
+ACCOUNT NUMBER: ACC-823276258
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #09605 initiated under PAN-Aadhaar Linking guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,537,900.
+3. Customer Communication History: Customer CUST-399619 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-763 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

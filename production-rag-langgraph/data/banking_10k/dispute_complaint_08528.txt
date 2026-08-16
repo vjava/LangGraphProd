@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08528
+CATEGORY: DISPUTE_COMPLAINT
+SUB-CATEGORY: Unauthorized Debit
+CUSTOMER ID: CUST-709926
+ACCOUNT NUMBER: ACC-437092194
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: PENDING VERIFICATION
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08528 initiated under Unauthorized Debit guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,265,051.
+3. Customer Communication History: Customer CUST-709926 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-139 passed with risk status: PENDING VERIFICATION.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

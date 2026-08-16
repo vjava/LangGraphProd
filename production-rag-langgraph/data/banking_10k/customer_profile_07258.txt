@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-07258
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-366531
+ACCOUNT NUMBER: ACC-296672213
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: FLAGGED FOR COMPLIANCE
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #07258 initiated under NRI Account guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,082,200.
+3. Customer Communication History: Customer CUST-366531 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-488 passed with risk status: FLAGGED FOR COMPLIANCE.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

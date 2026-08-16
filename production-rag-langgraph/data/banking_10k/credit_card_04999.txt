@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-04999
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Reward Point Redemption
+CUSTOMER ID: CUST-403204
+ACCOUNT NUMBER: ACC-616493245
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #04999 initiated under Reward Point Redemption guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 721,971.
+3. Customer Communication History: Customer CUST-403204 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-542 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05959
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-316125
+ACCOUNT NUMBER: ACC-621917803
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05959 initiated under NRI Account guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,339,235.
+3. Customer Communication History: Customer CUST-316125 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-791 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

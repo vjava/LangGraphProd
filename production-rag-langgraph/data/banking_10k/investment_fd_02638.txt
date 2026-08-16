@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-02638
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Dmat Account Sync
+CUSTOMER ID: CUST-802346
+ACCOUNT NUMBER: ACC-190060752
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #02638 initiated under Dmat Account Sync guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 881,317.
+3. Customer Communication History: Customer CUST-802346 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-651 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

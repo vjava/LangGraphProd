@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08351
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: PAN-Aadhaar Linking
+CUSTOMER ID: CUST-905521
+ACCOUNT NUMBER: ACC-398693642
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08351 initiated under PAN-Aadhaar Linking guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,417,457.
+3. Customer Communication History: Customer CUST-905521 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-952 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00844
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Dmat Account Sync
+CUSTOMER ID: CUST-610493
+ACCOUNT NUMBER: ACC-194451077
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00844 initiated under Dmat Account Sync guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,318,446.
+3. Customer Communication History: Customer CUST-610493 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-676 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

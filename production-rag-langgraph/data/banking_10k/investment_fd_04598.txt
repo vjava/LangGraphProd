@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-04598
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Sovereign Gold Bond
+CUSTOMER ID: CUST-241244
+ACCOUNT NUMBER: ACC-262963433
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #04598 initiated under Sovereign Gold Bond guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,498,769.
+3. Customer Communication History: Customer CUST-241244 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-433 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

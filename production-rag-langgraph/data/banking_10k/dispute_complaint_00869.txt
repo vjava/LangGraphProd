@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00869
+CATEGORY: DISPUTE_COMPLAINT
+SUB-CATEGORY: Unauthorized Debit
+CUSTOMER ID: CUST-806037
+ACCOUNT NUMBER: ACC-199006250
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00869 initiated under Unauthorized Debit guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 393,459.
+3. Customer Communication History: Customer CUST-806037 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-150 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08261
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: Video KYC Verification
+CUSTOMER ID: CUST-294480
+ACCOUNT NUMBER: ACC-860848027
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08261 initiated under Video KYC Verification guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,131,382.
+3. Customer Communication History: Customer CUST-294480 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-439 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

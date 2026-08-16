@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-03530
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Reward Point Redemption
+CUSTOMER ID: CUST-413228
+ACCOUNT NUMBER: ACC-638630167
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #03530 initiated under Reward Point Redemption guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,238,293.
+3. Customer Communication History: Customer CUST-413228 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-407 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

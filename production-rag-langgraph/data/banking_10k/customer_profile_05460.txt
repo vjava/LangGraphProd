@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05460
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: Salaried Account
+CUSTOMER ID: CUST-416620
+ACCOUNT NUMBER: ACC-650182332
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05460 initiated under Salaried Account guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,497,019.
+3. Customer Communication History: Customer CUST-416620 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-126 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

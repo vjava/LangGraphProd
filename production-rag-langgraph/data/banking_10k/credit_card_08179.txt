@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08179
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Annual Fee Waiver
+CUSTOMER ID: CUST-637408
+ACCOUNT NUMBER: ACC-325913948
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08179 initiated under Annual Fee Waiver guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,704,038.
+3. Customer Communication History: Customer CUST-637408 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-241 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

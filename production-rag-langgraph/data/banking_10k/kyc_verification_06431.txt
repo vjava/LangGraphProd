@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-06431
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: PAN-Aadhaar Linking
+CUSTOMER ID: CUST-893856
+ACCOUNT NUMBER: ACC-425064741
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #06431 initiated under PAN-Aadhaar Linking guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,458,384.
+3. Customer Communication History: Customer CUST-893856 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-647 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

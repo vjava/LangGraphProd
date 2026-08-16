@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-01572
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Dmat Account Sync
+CUSTOMER ID: CUST-757626
+ACCOUNT NUMBER: ACC-330780368
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #01572 initiated under Dmat Account Sync guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 923,919.
+3. Customer Communication History: Customer CUST-757626 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-822 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

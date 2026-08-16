@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-04768
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-364065
+ACCOUNT NUMBER: ACC-310621399
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #04768 initiated under NRI Account guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 874,891.
+3. Customer Communication History: Customer CUST-364065 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-622 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

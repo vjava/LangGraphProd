@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-07541
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Dmat Account Sync
+CUSTOMER ID: CUST-510157
+ACCOUNT NUMBER: ACC-432570999
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #07541 initiated under Dmat Account Sync guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,907,663.
+3. Customer Communication History: Customer CUST-510157 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-162 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

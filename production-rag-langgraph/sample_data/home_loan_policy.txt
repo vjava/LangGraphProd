@@ -1,0 +1,15 @@
+﻿HOME LOAN POLICY - APEX BANK (Version 2.0)
+
+1. ELIGIBILITY CRITERIA:
+- Minimum age of applicant: 21 years at loan application.
+- Maximum age at loan maturity: 65 years for salaried and 70 years for self-employed individuals.
+- Minimum monthly income: INR 25,000 net for salaried applicants.
+
+2. TENURE AND INTEREST RATES:
+- Maximum home loan tenure is 30 years (360 months).
+- Interest rates start at 8.40% per annum for borrowers with a CIBIL score of 750 or higher.
+
+3. LOAN TO VALUE (LTV) RATIO:
+- Up to INR 30 Lakhs: LTV up to 90%.
+- INR 30 Lakhs to INR 75 Lakhs: LTV up to 80%.
+- Above INR 75 Lakhs: LTV up to 75%.

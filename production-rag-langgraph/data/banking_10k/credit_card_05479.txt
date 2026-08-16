@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05479
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Annual Fee Waiver
+CUSTOMER ID: CUST-611467
+ACCOUNT NUMBER: ACC-557920637
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: FLAGGED FOR COMPLIANCE
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05479 initiated under Annual Fee Waiver guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 484,931.
+3. Customer Communication History: Customer CUST-611467 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-338 passed with risk status: FLAGGED FOR COMPLIANCE.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

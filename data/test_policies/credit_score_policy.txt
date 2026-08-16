@@ -1,0 +1,5 @@
+﻿CREDIT SCORE AND CIBIL POLICY:
+1. Credit Score Range: The acceptable credit score (CIBIL) for loan approval ranges from 300 to 900.
+2. Minimum Eligible Score: A minimum credit score of 750 is required for pre-approved home and personal loans.
+3. Credit Score Factors: Scores are determined by payment history (35%), credit utilization ratio (30%), length of credit history (15%), credit mix (10%), and new credit inquiries (10%).
+4. Low Score Penalty: Applicants with a credit score below 650 will face an additional 1.5% interest rate penalty or application rejection.

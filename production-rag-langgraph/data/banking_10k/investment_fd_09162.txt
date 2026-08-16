@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-09162
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Dmat Account Sync
+CUSTOMER ID: CUST-479648
+ACCOUNT NUMBER: ACC-612431359
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #09162 initiated under Dmat Account Sync guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,767,096.
+3. Customer Communication History: Customer CUST-479648 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-474 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

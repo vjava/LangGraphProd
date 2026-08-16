@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00817
+CATEGORY: DISPUTE_COMPLAINT
+SUB-CATEGORY: ATM Cash Non-Dispense
+CUSTOMER ID: CUST-115579
+ACCOUNT NUMBER: ACC-264609419
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00817 initiated under ATM Cash Non-Dispense guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 603,432.
+3. Customer Communication History: Customer CUST-115579 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-195 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

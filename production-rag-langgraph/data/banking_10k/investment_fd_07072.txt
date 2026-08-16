@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-07072
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Sovereign Gold Bond
+CUSTOMER ID: CUST-611203
+ACCOUNT NUMBER: ACC-600133885
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #07072 initiated under Sovereign Gold Bond guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 380,645.
+3. Customer Communication History: Customer CUST-611203 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-110 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

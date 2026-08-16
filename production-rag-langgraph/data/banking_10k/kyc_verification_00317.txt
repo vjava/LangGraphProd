@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00317
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: PAN-Aadhaar Linking
+CUSTOMER ID: CUST-775818
+ACCOUNT NUMBER: ACC-581525318
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00317 initiated under PAN-Aadhaar Linking guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,294,900.
+3. Customer Communication History: Customer CUST-775818 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-793 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

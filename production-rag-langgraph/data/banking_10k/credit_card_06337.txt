@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-06337
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Annual Fee Waiver
+CUSTOMER ID: CUST-518580
+ACCOUNT NUMBER: ACC-679199315
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #06337 initiated under Annual Fee Waiver guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,230,258.
+3. Customer Communication History: Customer CUST-518580 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-470 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-09125
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-670278
+ACCOUNT NUMBER: ACC-804425690
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #09125 initiated under NRI Account guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,985,196.
+3. Customer Communication History: Customer CUST-670278 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-570 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

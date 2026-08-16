@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05311
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-532013
+ACCOUNT NUMBER: ACC-731793816
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05311 initiated under NRI Account guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,198,290.
+3. Customer Communication History: Customer CUST-532013 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-650 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

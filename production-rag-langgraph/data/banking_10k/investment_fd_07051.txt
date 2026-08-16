@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-07051
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Recurring Deposit Sweep-In
+CUSTOMER ID: CUST-576599
+ACCOUNT NUMBER: ACC-975988415
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #07051 initiated under Recurring Deposit Sweep-In guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,374,621.
+3. Customer Communication History: Customer CUST-576599 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-420 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

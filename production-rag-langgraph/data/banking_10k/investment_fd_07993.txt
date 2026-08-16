@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-07993
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Sovereign Gold Bond
+CUSTOMER ID: CUST-697092
+ACCOUNT NUMBER: ACC-980042901
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #07993 initiated under Sovereign Gold Bond guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 465,603.
+3. Customer Communication History: Customer CUST-697092 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-121 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

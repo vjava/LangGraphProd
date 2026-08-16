@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-01572
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Fraud Transaction Dispute
+CUSTOMER ID: CUST-831993
+ACCOUNT NUMBER: ACC-952300509
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #01572 initiated under Fraud Transaction Dispute guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,192,580.
+3. Customer Communication History: Customer CUST-831993 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-327 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

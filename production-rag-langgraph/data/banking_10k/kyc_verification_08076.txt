@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08076
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: PAN-Aadhaar Linking
+CUSTOMER ID: CUST-117920
+ACCOUNT NUMBER: ACC-924286489
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08076 initiated under PAN-Aadhaar Linking guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 467,858.
+3. Customer Communication History: Customer CUST-117920 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-293 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

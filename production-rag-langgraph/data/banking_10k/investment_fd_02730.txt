@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-02730
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Sovereign Gold Bond
+CUSTOMER ID: CUST-749892
+ACCOUNT NUMBER: ACC-205291012
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #02730 initiated under Sovereign Gold Bond guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 460,073.
+3. Customer Communication History: Customer CUST-749892 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-616 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

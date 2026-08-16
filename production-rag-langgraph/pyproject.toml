@@ -1,0 +1,31 @@
+[tool.poetry]
+name = "production-rag"
+version = "0.1.0"
+description = "Production-grade LangGraph RAG AI Platform"
+authors = ["AI Architect"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.103.0"
+uvicorn = "^0.23.2"
+pydantic = "^2.3.0"
+pydantic-settings = "^2.0.3"
+langchain = "^0.1.0"
+langgraph = "^0.0.26"
+sqlalchemy = "^2.0.20"
+pgvector = "^0.2.3"
+psycopg2-binary = "^2.9.7"
+alembic = "^1.12.0"
+asyncpg = "^0.28.0"
+httpx = "^0.25.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.2"
+pytest-asyncio = "^0.21.1"
+black = "^23.9.1"
+ruff = "^0.0.291"
+mypy = "^1.5.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

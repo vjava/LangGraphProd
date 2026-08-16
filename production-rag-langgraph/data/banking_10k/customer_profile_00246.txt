@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00246
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: Corporate Account
+CUSTOMER ID: CUST-755438
+ACCOUNT NUMBER: ACC-434599525
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00246 initiated under Corporate Account guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,189,775.
+3. Customer Communication History: Customer CUST-755438 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-248 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

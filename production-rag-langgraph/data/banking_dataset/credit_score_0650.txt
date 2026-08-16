@@ -1,0 +1,11 @@
+DOCUMENT ID: BANK-DOC-0650
+CATEGORY: CREDIT_SCORE
+ISSUER / REGULATOR: Axis
+TOPIC: Correction Process
+
+OFFICIAL POLICY SPECIFICATION:
+1. Overview: This standard governs the rules and operating procedures for correction process within credit score.
+2. Key Condition #650: The standard threshold requirement for compliance code REF-7983 must be verified before approval.
+3. Financial Limits: Standard interest / penalty rates applicable are set at 4.55% per annum.
+4. Compliance Requirement: Customer must submit mandatory documentation under Correction Process guidelines issued by Axis.
+5. Validity: Updated for regulatory review guidelines 2026.

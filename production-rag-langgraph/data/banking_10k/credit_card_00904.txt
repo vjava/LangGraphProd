@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00904
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Reward Point Redemption
+CUSTOMER ID: CUST-301902
+ACCOUNT NUMBER: ACC-522400817
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: PENDING VERIFICATION
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00904 initiated under Reward Point Redemption guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,884,432.
+3. Customer Communication History: Customer CUST-301902 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-152 passed with risk status: PENDING VERIFICATION.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

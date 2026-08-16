@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00685
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Recurring Deposit Sweep-In
+CUSTOMER ID: CUST-972555
+ACCOUNT NUMBER: ACC-135966977
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00685 initiated under Recurring Deposit Sweep-In guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,352,732.
+3. Customer Communication History: Customer CUST-972555 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-593 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

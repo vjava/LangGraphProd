@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00489
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Recurring Deposit Sweep-In
+CUSTOMER ID: CUST-959509
+ACCOUNT NUMBER: ACC-683595759
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00489 initiated under Recurring Deposit Sweep-In guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 281,973.
+3. Customer Communication History: Customer CUST-959509 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-671 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-02881
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: PAN-Aadhaar Linking
+CUSTOMER ID: CUST-194715
+ACCOUNT NUMBER: ACC-712971862
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #02881 initiated under PAN-Aadhaar Linking guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 643,765.
+3. Customer Communication History: Customer CUST-194715 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-217 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

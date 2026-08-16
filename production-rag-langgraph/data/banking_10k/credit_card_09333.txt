@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-09333
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Reward Point Redemption
+CUSTOMER ID: CUST-306567
+ACCOUNT NUMBER: ACC-538465377
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #09333 initiated under Reward Point Redemption guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,228,622.
+3. Customer Communication History: Customer CUST-306567 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-558 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

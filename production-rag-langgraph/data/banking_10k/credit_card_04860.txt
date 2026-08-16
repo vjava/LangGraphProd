@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-04860
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Fraud Transaction Dispute
+CUSTOMER ID: CUST-199402
+ACCOUNT NUMBER: ACC-957978131
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #04860 initiated under Fraud Transaction Dispute guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 172,583.
+3. Customer Communication History: Customer CUST-199402 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-101 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

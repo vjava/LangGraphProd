@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05237
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Reward Point Redemption
+CUSTOMER ID: CUST-136142
+ACCOUNT NUMBER: ACC-672414907
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05237 initiated under Reward Point Redemption guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,152,008.
+3. Customer Communication History: Customer CUST-136142 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-626 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

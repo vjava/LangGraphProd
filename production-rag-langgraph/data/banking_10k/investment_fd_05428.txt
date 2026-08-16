@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05428
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Tax Saver FD
+CUSTOMER ID: CUST-127134
+ACCOUNT NUMBER: ACC-496316561
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05428 initiated under Tax Saver FD guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,725,946.
+3. Customer Communication History: Customer CUST-127134 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-646 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

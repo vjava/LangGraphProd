@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00120
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Limit Enhancement
+CUSTOMER ID: CUST-881094
+ACCOUNT NUMBER: ACC-371927728
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00120 initiated under Limit Enhancement guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,261,724.
+3. Customer Communication History: Customer CUST-881094 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-746 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

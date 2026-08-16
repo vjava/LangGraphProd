@@ -1,0 +1,7 @@
+﻿# Production-Ready Banking RAG System with PGVector, Ollama & FastAPI
+
+A high-performance, asynchronous Retrieval-Augmented Generation (RAG) system built with **FastAPI**, **SQLAlchemy (Async)**, **PGVector / PostgreSQL**, **Ollama**, and **Streamlit**. Designed for ingesting, chunking, embedding, and querying internal banking policies, credit score guidelines, and KYC rules.
+
+---
+
+## 🛠️ System Architecture & Workflow

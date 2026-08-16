@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-01009
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Tax Saver FD
+CUSTOMER ID: CUST-147663
+ACCOUNT NUMBER: ACC-883686842
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #01009 initiated under Tax Saver FD guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 565,291.
+3. Customer Communication History: Customer CUST-147663 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-100 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

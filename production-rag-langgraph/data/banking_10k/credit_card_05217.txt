@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05217
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Annual Fee Waiver
+CUSTOMER ID: CUST-741886
+ACCOUNT NUMBER: ACC-986332899
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05217 initiated under Annual Fee Waiver guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,700,081.
+3. Customer Communication History: Customer CUST-741886 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-176 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

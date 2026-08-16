@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-07478
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Recurring Deposit Sweep-In
+CUSTOMER ID: CUST-405069
+ACCOUNT NUMBER: ACC-767881779
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: FLAGGED FOR COMPLIANCE
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #07478 initiated under Recurring Deposit Sweep-In guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,132,214.
+3. Customer Communication History: Customer CUST-405069 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-882 passed with risk status: FLAGGED FOR COMPLIANCE.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

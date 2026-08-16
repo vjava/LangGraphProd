@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-04489
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: Salaried Account
+CUSTOMER ID: CUST-464277
+ACCOUNT NUMBER: ACC-511060983
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #04489 initiated under Salaried Account guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 595,784.
+3. Customer Communication History: Customer CUST-464277 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-156 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

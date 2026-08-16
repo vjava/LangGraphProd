@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-03699
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Sovereign Gold Bond
+CUSTOMER ID: CUST-512388
+ACCOUNT NUMBER: ACC-685992508
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #03699 initiated under Sovereign Gold Bond guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 800,820.
+3. Customer Communication History: Customer CUST-512388 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-152 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

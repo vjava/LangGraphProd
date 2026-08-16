@@ -1,0 +1,11 @@
+DOCUMENT ID: BANK-DOC-0073
+CATEGORY: HOME_LOAN
+ISSUER / REGULATOR: National Banking Rule
+TOPIC: Eligibility
+
+OFFICIAL POLICY SPECIFICATION:
+1. Overview: This standard governs the rules and operating procedures for eligibility within home loan.
+2. Key Condition #73: The standard threshold requirement for compliance code REF-7815 must be verified before approval.
+3. Financial Limits: Standard interest / penalty rates applicable are set at 6.84% per annum.
+4. Compliance Requirement: Customer must submit mandatory documentation under Eligibility guidelines issued by National Banking Rule.
+5. Validity: Updated for regulatory review guidelines 2026.

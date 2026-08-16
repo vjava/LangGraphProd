@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08840
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: Video KYC Verification
+CUSTOMER ID: CUST-281857
+ACCOUNT NUMBER: ACC-368219074
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: FLAGGED FOR COMPLIANCE
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08840 initiated under Video KYC Verification guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,258,131.
+3. Customer Communication History: Customer CUST-281857 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-388 passed with risk status: FLAGGED FOR COMPLIANCE.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

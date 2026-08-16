@@ -1,0 +1,4 @@
+﻿VALID IDENTITY PROOF DOCUMENTS POLICY:
+1. Accepted Proof of Identity (POI): The valid government-issued identity documents accepted for account opening and loan processing are Passport, Aadhaar Card, Voter ID Card, Driving License, and PAN Card.
+2. Validity Requirement: All identity documents must be unexpired and clearly legible.
+3. Verification: Video KYC or physical verification against original documents is mandatory for high-value transactions above INR 50,000.

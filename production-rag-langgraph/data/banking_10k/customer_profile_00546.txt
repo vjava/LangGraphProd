@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00546
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-988651
+ACCOUNT NUMBER: ACC-987939972
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00546 initiated under NRI Account guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 431,368.
+3. Customer Communication History: Customer CUST-988651 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-983 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

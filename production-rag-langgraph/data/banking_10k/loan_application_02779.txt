@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-02779
+CATEGORY: LOAN_APPLICATION
+SUB-CATEGORY: MSME Business Loan
+CUSTOMER ID: CUST-373426
+ACCOUNT NUMBER: ACC-198010410
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #02779 initiated under MSME Business Loan guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,188,854.
+3. Customer Communication History: Customer CUST-373426 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-178 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-04944
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Annual Fee Waiver
+CUSTOMER ID: CUST-680936
+ACCOUNT NUMBER: ACC-479978365
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #04944 initiated under Annual Fee Waiver guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,081,557.
+3. Customer Communication History: Customer CUST-680936 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-795 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

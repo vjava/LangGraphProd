@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-02601
+CATEGORY: DISPUTE_COMPLAINT
+SUB-CATEGORY: Unauthorized Debit
+CUSTOMER ID: CUST-663435
+ACCOUNT NUMBER: ACC-808629279
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #02601 initiated under Unauthorized Debit guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,671,345.
+3. Customer Communication History: Customer CUST-663435 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-148 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

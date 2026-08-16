@@ -1,0 +1,4 @@
+﻿SAVINGS ACCOUNT OPERATING RULES:
+1. Minimum Balance: The daily average minimum balance requirement for metro branches is INR 10,000, and for rural branches is INR 2,500.
+2. Interest Rate: Savings account interest is calculated daily and credited quarterly at an annual rate of 4.0%.
+3. ATM Daily Limit: The maximum daily cash withdrawal limit using a debit card is INR 50,000.

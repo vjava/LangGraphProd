@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-03402
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Dmat Account Sync
+CUSTOMER ID: CUST-250590
+ACCOUNT NUMBER: ACC-542871749
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #03402 initiated under Dmat Account Sync guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,024,259.
+3. Customer Communication History: Customer CUST-250590 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-834 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

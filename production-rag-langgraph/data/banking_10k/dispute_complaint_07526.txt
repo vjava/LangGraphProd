@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-07526
+CATEGORY: DISPUTE_COMPLAINT
+SUB-CATEGORY: Unauthorized Debit
+CUSTOMER ID: CUST-385585
+ACCOUNT NUMBER: ACC-503724664
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #07526 initiated under Unauthorized Debit guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,969,129.
+3. Customer Communication History: Customer CUST-385585 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-827 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

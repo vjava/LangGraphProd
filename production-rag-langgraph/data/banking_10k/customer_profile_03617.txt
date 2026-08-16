@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-03617
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: NRI Account
+CUSTOMER ID: CUST-388935
+ACCOUNT NUMBER: ACC-498224730
+BRANCH LOCATION: Hyderabad HITEC City
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #03617 initiated under NRI Account guidelines at Hyderabad HITEC City.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,003,419.
+3. Customer Communication History: Customer CUST-388935 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-488 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

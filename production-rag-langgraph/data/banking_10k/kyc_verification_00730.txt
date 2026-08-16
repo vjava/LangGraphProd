@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00730
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: Re-KYC Audit
+CUSTOMER ID: CUST-215109
+ACCOUNT NUMBER: ACC-839246745
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00730 initiated under Re-KYC Audit guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,172,831.
+3. Customer Communication History: Customer CUST-215109 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-347 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

@@ -1,0 +1,13 @@
+﻿KYC AND IDENTIFICATION POLICY - APEX BANK
+
+1. ACCEPTABLE PROOF OF IDENTITY (POI):
+- Passport
+- Aadhaar Card
+- Voter ID Card
+- Driving License
+- PAN Card (mandatory for transactions above INR 50,000)
+
+2. ACCEPTABLE PROOF OF ADDRESS (POA):
+- Recent Utility Bills (Electricity, Gas, Water - not older than 3 months)
+- Bank Account Statement with current address
+- Passport or Aadhaar Card

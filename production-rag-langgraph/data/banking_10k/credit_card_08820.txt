@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08820
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Annual Fee Waiver
+CUSTOMER ID: CUST-380485
+ACCOUNT NUMBER: ACC-451314992
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08820 initiated under Annual Fee Waiver guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 895,689.
+3. Customer Communication History: Customer CUST-380485 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-193 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

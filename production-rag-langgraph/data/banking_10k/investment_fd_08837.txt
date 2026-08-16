@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-08837
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Tax Saver FD
+CUSTOMER ID: CUST-420577
+ACCOUNT NUMBER: ACC-188110815
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #08837 initiated under Tax Saver FD guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 2,294,892.
+3. Customer Communication History: Customer CUST-420577 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-585 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

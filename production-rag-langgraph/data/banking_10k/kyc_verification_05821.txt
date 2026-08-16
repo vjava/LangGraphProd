@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05821
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: Address Change Request
+CUSTOMER ID: CUST-279304
+ACCOUNT NUMBER: ACC-218740498
+BRANCH LOCATION: Bengaluru MG Road
+CURRENT STATUS: PENDING VERIFICATION
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05821 initiated under Address Change Request guidelines at Bengaluru MG Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 837,477.
+3. Customer Communication History: Customer CUST-279304 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-126 passed with risk status: PENDING VERIFICATION.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

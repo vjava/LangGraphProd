@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-01996
+CATEGORY: CREDIT_CARD
+SUB-CATEGORY: Annual Fee Waiver
+CUSTOMER ID: CUST-157298
+ACCOUNT NUMBER: ACC-203418829
+BRANCH LOCATION: Delhi CP Branch
+CURRENT STATUS: UNDER AUDIT
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #01996 initiated under Annual Fee Waiver guidelines at Delhi CP Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 444,362.
+3. Customer Communication History: Customer CUST-157298 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-597 passed with risk status: UNDER AUDIT.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

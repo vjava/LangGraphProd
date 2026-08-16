@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-03723
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Recurring Deposit Sweep-In
+CUSTOMER ID: CUST-686933
+ACCOUNT NUMBER: ACC-811065805
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #03723 initiated under Recurring Deposit Sweep-In guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 653,496.
+3. Customer Communication History: Customer CUST-686933 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-221 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

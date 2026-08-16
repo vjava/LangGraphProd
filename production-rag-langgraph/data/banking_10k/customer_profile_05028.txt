@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-05028
+CATEGORY: CUSTOMER_PROFILE
+SUB-CATEGORY: HNI Premium Customer
+CUSTOMER ID: CUST-944171
+ACCOUNT NUMBER: ACC-196504210
+BRANCH LOCATION: Mumbai Fort Branch
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #05028 initiated under HNI Premium Customer guidelines at Mumbai Fort Branch.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 361,197.
+3. Customer Communication History: Customer CUST-944171 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-197 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

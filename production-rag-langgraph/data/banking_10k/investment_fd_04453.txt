@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-04453
+CATEGORY: INVESTMENT_FD
+SUB-CATEGORY: Dmat Account Sync
+CUSTOMER ID: CUST-574899
+ACCOUNT NUMBER: ACC-293871695
+BRANCH LOCATION: Chennai Mount Road
+CURRENT STATUS: RESOLVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #04453 initiated under Dmat Account Sync guidelines at Chennai Mount Road.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 1,539,353.
+3. Customer Communication History: Customer CUST-574899 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-530 passed with risk status: RESOLVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.

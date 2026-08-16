@@ -1,0 +1,11 @@
+DOCUMENT ID: BANK-DOC-0460
+CATEGORY: KYC_POLICY
+ISSUER / REGULATOR: HDFC
+TOPIC: Identity Proof
+
+OFFICIAL POLICY SPECIFICATION:
+1. Overview: This standard governs the rules and operating procedures for identity proof within kyc policy.
+2. Key Condition #460: The standard threshold requirement for compliance code REF-6472 must be verified before approval.
+3. Financial Limits: Standard interest / penalty rates applicable are set at 10.99% per annum.
+4. Compliance Requirement: Customer must submit mandatory documentation under Identity Proof guidelines issued by HDFC.
+5. Validity: Updated for regulatory review guidelines 2026.

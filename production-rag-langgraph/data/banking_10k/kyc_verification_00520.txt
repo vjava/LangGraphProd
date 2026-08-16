@@ -1,0 +1,14 @@
+DOCUMENT REF: DOC-2026-BANK-00520
+CATEGORY: KYC_VERIFICATION
+SUB-CATEGORY: Address Change Request
+CUSTOMER ID: CUST-969892
+ACCOUNT NUMBER: ACC-591447398
+BRANCH LOCATION: Kolkata Park Street
+CURRENT STATUS: APPROVED
+
+RECORD DETAILS & POLICY CASE SPECIFICATION:
+1. Incident / Application Overview: Case record #00520 initiated under Address Change Request guidelines at Kolkata Park Street.
+2. Associated Financial Value: Evaluated transaction / credit assessment limit set at INR 474,985.
+3. Customer Communication History: Customer CUST-969892 submitted verified identity documentation under standard banking regulations 2026.
+4. Operational Compliance Note: Security protocol audit code SEC-204 passed with risk status: APPROVED.
+5. Service Level Agreement (SLA): Mandatory resolution timeframe bounded within 48 business hours.
